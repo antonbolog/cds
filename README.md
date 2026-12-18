@@ -6,7 +6,7 @@ Full-stack delivery management app. Factory Method pattern for delivery strategi
 
 ## Stack
 
-**Backend:** PHP 8.3, PostgreSQL 16, FastRoute, PHPUnit 10, phpstan level 6
+**Backend:** PHP 8.3, PostgreSQL 16, FastRoute, PHPUnit 12, phpstan level 6
 **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Framer Motion, React Query, Vitest + MSW
 **Infra:** Docker Compose (nginx, php-fpm, postgres, node)
 
